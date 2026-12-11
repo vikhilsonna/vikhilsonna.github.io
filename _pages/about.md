@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Senior Research Fellow at the [Indian Institute of Technology Madras](https://www.iitm.ac.in/) and a PhD candidate in Economics at the [Madras School of Economics](https://www.mse.ac.in/), Chennai. I submitted my doctoral thesis, *“Impact of Unconditional Cash Transfers in Agriculture: Evidence from Indian States”*, in August 2026 and defended it in December 2026.
+I am a Senior Research Fellow at the [Indian Institute of Technology Madras](https://www.iitm.ac.in/), where I work on the Deep Ocean Mission project. I completed my PhD in Economics at the [Madras School of Economics](https://www.mse.ac.in/), Chennai, in December 2026. My thesis, *“Impact of Unconditional Cash Transfers in Agriculture: Evidence from Indian States”*, was supervised by Prof. K. S. Kavi Kumar.
 
-My research areas are **Agricultural Economics, Economics of Climate Change, Environmental Economics, Labour Economics and Development Economics**.
+My primary fields are **Agricultural, Environmental and Climate Change Economics**, and I also work in **Development, Labour and Energy Economics**.
 
 <nav class="home-links" aria-label="Contact and profile links">
   <a href="mailto:phd23vikhil@mse.ac.in"><i class="fas fa-envelope" aria-hidden="true"></i><span>phd23vikhil@mse.ac.in</span></a>
@@ -20,9 +20,9 @@ My research areas are **Agricultural Economics, Economics of Climate Change, Env
   <a href="{{ '/cv/' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i><span>CV</span></a>
 </nav>
 
-I hold an M.A. in Applied Economics from Christ University, Bengaluru (2022) and a B.A. in Economics, Public Administration and History from Osmania University, Hyderabad (2020). I qualified UGC-NET and Telangana SET in Economics in 2023.
+I hold an M.A. in Applied Economics from Christ University, Bengaluru (2022) and a B.A. in Economics, Public Administration and History from Osmania University, Hyderabad (2020). I qualified UGC-NET and Telangana SET in Economics in 2023, and I received an AARES travel grant to present at the 71st AARES Annual Conference in Melbourne in February 2027.
 
-Since 2024 I have been a Teaching Assistant at the Madras School of Economics for Econometrics, Applied Micro-Econometrics and Statistical Methods. From May 2024 to June 2025 I was part of the Integrated Resource Planning Initiative in Tamil Nadu (WRI India, with Prayas (Energy Group) and EmLab, UC Berkeley).
+Between 2024 and 2026 I was a Teaching Assistant at the Madras School of Economics for Econometric Methods, Microeconomics I, Applied Microeconometrics and Mathematical Statistics in the M.A. programme, and for Public Economics in the B.A. programme. From May 2024 to June 2025 I was part of the Integrated Resource Planning Initiative in Tamil Nadu (WRI India, with Prayas (Energy Group) and EMLab, UC Berkeley).
 
 {% include research-content.html groups="jmp,published,review" %}
 
