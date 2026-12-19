@@ -12,8 +12,7 @@ I am a Senior Research Fellow at the [Indian Institute of Technology Madras](htt
 My primary fields are **Agricultural, Environmental and Climate Change Economics**, and I also work in **Development, Labour and Energy Economics**.
 
 <nav class="home-links" aria-label="Contact and profile links">
-  <a href="mailto:phd23vikhil@mse.ac.in"><i class="fas fa-envelope" aria-hidden="true"></i><span>phd23vikhil@mse.ac.in</span></a>
-  <a href="mailto:vikhils944@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>vikhils944@gmail.com</span></a>
+  <a href="mailto:vikhil.econ@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>vikhil.econ@gmail.com</span></a>
   <a href="https://www.linkedin.com/in/vikhil-sonna-137169421"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
   <a href="https://scholar.google.com/citations?user=yFi-UpoAAAAJ&hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a>
   <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7515409"><i class="ai ai-ssrn" aria-hidden="true"></i><span>SSRN</span></a>
